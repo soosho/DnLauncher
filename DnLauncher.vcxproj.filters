@@ -1,0 +1,465 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Extern">
+      <UniqueIdentifier>{39238e41-3c94-447a-a185-04d2ccbd567e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Extern\Graphic">
+      <UniqueIdentifier>{5993ac51-7b61-4db6-810d-0b2d3192bf80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Extern\Graphic\CxImage">
+      <UniqueIdentifier>{1105d049-11a8-4a73-87f0-a4ee7e8b35d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Extern\MD5">
+      <UniqueIdentifier>{84c6494f-48be-4950-a406-39bf7a8c104d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Extern\RTPatch">
+      <UniqueIdentifier>{1e141d41-31c8-4dd1-a1ac-a64b326497e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country">
+      <UniqueIdentifier>{aa6f0c1b-df5e-4f81-b939-ee55802cc9ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\TEST">
+      <UniqueIdentifier>{fc7c4be2-01ec-46c8-b2af-0096aa7e3b8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\TWN">
+      <UniqueIdentifier>{f9e4a1c4-4453-4789-b4ae-38b8d090a838}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\CHN">
+      <UniqueIdentifier>{10b68ad5-05da-4c0a-8c0b-09c5519f6537}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\JPN">
+      <UniqueIdentifier>{ca3fa114-14a6-4503-b086-a607b9a9fc3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\KOR">
+      <UniqueIdentifier>{0d39bf06-4240-4254-8463-cec66431d3c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\USA">
+      <UniqueIdentifier>{1cb0f550-bec9-4a93-a5f6-80d14ab6f390}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\SG">
+      <UniqueIdentifier>{808b05d4-1311-43f7-bbf6-e42cde3bda0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\THAI">
+      <UniqueIdentifier>{95205152-2a74-4079-b174-9da3c070fe77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\EU">
+      <UniqueIdentifier>{6d45e62e-34e7-4b7e-adfc-8fcdf72de2d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\IDN">
+      <UniqueIdentifier>{80ee9bd4-20f0-4f91-8b36-e62ae88c934b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\RUS">
+      <UniqueIdentifier>{c6ca693c-58ca-4839-9a77-3f55d844d28c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Country\KRAZ">
+      <UniqueIdentifier>{be73bc50-e320-4435-b865-b10e983b3069}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DnAccountManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnControlData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnExplorerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnFIrstPatchDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnFirstPatchInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnHtmlView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnLauncher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnOptionData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnOptionDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnPatchInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnPatchThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DnUtil.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RLKTAuth.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Extern\LogWnd.cpp">
+      <Filter>Extern</Filter>
+    </ClCompile>
+    <ClCompile Include="Extern\ColorStatic.cpp">
+      <Filter>Extern\Graphic</Filter>
+    </ClCompile>
+    <ClCompile Include="Extern\SkinProgress.cpp">
+      <Filter>Extern\Graphic</Filter>
+    </ClCompile>
+    <ClCompile Include="Extern\xSkinButton.cpp">
+      <Filter>Extern\Graphic</Filter>
+    </ClCompile>
+    <ClCompile Include="Extern\MD5Checksum.cpp">
+      <Filter>Extern\MD5</Filter>
+    </ClCompile>
+    <ClCompile Include="MD5Text.cpp">
+      <Filter>Extern\MD5</Filter>
+    </ClCompile>
+    <ClCompile Include="DnLauncherDlg.cpp">
+      <Filter>Country</Filter>
+    </ClCompile>
+    <ClCompile Include="DnServiceModule.cpp">
+      <Filter>Country</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\TEST\DnLauncherDlgTEST.cpp">
+      <Filter>Country\TEST</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\TEST\DnServiceModuleTEST.cpp">
+      <Filter>Country\TEST</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\TWN\DnLauncherDlgTWN.cpp">
+      <Filter>Country\TWN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\TWN\DnServiceModuleTWN.cpp">
+      <Filter>Country\TWN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\CHN\DnLauncherDlgCHN.cpp">
+      <Filter>Country\CHN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\CHN\DnServiceModuleCHN.cpp">
+      <Filter>Country\CHN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\JPN\DnLauncherDlgJPN.cpp">
+      <Filter>Country\JPN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\JPN\DnNHNService.cpp">
+      <Filter>Country\JPN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\JPN\DnServiceModuleJPN.cpp">
+      <Filter>Country\JPN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\KOR\DnLauncherDlgKOR.cpp">
+      <Filter>Country\KOR</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\KOR\DnServiceModuleKOR.cpp">
+      <Filter>Country\KOR</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\USA\DnLauncherDlgUSA.cpp">
+      <Filter>Country\USA</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\USA\DnServiceModuleUSA.cpp">
+      <Filter>Country\USA</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\SG\DnLauncherDlgSG.cpp">
+      <Filter>Country\SG</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\SG\DnServiceModuleSG.cpp">
+      <Filter>Country\SG</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\THAI\DnLauncherDlgTHAI.cpp">
+      <Filter>Country\THAI</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\THAI\DnServiceModuleTHAI.cpp">
+      <Filter>Country\THAI</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\EU\DnLauncherDlgEU.cpp">
+      <Filter>Country\EU</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\EU\DnServiceModuleEU.cpp">
+      <Filter>Country\EU</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\IDN\DnLauncherDlgIDN.cpp">
+      <Filter>Country\IDN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\IDN\DnServiceModuleIDN.cpp">
+      <Filter>Country\IDN</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\RUS\DnLauncherDlgRUS.cpp">
+      <Filter>Country\RUS</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\RUS\DnServiceModuleRUS.cpp">
+      <Filter>Country\RUS</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\KRAZ\DnLauncherDlgKRAZ.cpp">
+      <Filter>Country\KRAZ</Filter>
+    </ClCompile>
+    <ClCompile Include="Country\KRAZ\DnServiceModuleKRAZ.cpp">
+      <Filter>Country\KRAZ</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Define.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnAccountManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnControlData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnDefine_Launcher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnExplorerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnFIrstPatchDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnFirstPatchInfo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnHtmlView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnLauncher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnOptionData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnOptionDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnPatchInfo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnPatchThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DnUtil.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RLKTAuth.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\LogWnd.h">
+      <Filter>Extern</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\SHFolderDialog.h">
+      <Filter>Extern</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\Color.h">
+      <Filter>Extern\Graphic</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\ColorStatic.h">
+      <Filter>Extern\Graphic</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\SkinProgress.h">
+      <Filter>Extern\Graphic</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\xSkinButton.h">
+      <Filter>Extern\Graphic</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\xfile.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximabmp.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximacfg.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximadef.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximage.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximagif.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximaico.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximaiter.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximajas.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximajbg.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximajpg.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximamng.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximapcx.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximapng.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximaraw.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximaska.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximatga.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximath.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximatif.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximawbmp.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\ximawmf.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\xiofile.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\CxImage\xmemfile.h">
+      <Filter>Extern\Graphic\CxImage</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\MD5Checksum.h">
+      <Filter>Extern\MD5</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\MD5ChecksumDefines.h">
+      <Filter>Extern\MD5</Filter>
+    </ClInclude>
+    <ClInclude Include="MD5Text.h">
+      <Filter>Extern\MD5</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern\RTPatch\patchwin.h">
+      <Filter>Extern\RTPatch</Filter>
+    </ClInclude>
+    <ClInclude Include="DnLauncherDlg.h">
+      <Filter>Country</Filter>
+    </ClInclude>
+    <ClInclude Include="DnServiceModule.h">
+      <Filter>Country</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\TEST\DnLauncherDlgTEST.h">
+      <Filter>Country\TEST</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\TEST\DnServiceModuleTEST.h">
+      <Filter>Country\TEST</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\TWN\DnLauncherDlgTWN.h">
+      <Filter>Country\TWN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\TWN\DnServiceModuleTWN.h">
+      <Filter>Country\TWN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\CHN\DnLauncherDlgCHN.h">
+      <Filter>Country\CHN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\CHN\DnServiceModuleCHN.h">
+      <Filter>Country\CHN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\JPN\DnLauncherDlgJPN.h">
+      <Filter>Country\JPN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\JPN\DnNHNService.h">
+      <Filter>Country\JPN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\JPN\DnServiceModuleJPN.h">
+      <Filter>Country\JPN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\KOR\DnLauncherDlgKOR.h">
+      <Filter>Country\KOR</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\KOR\DnServiceModuleKOR.h">
+      <Filter>Country\KOR</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\USA\DnLauncherDlgUSA.h">
+      <Filter>Country\USA</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\USA\DnServiceModuleUSA.h">
+      <Filter>Country\USA</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\SG\DnLauncherDlgSG.h">
+      <Filter>Country\SG</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\SG\DnServiceModuleSG.h">
+      <Filter>Country\SG</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\THAI\DnLauncherDlgTHAI.h">
+      <Filter>Country\THAI</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\THAI\DnServiceModuleTHAI.h">
+      <Filter>Country\THAI</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\EU\DnLauncherDlgEU.h">
+      <Filter>Country\EU</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\EU\DnServiceModuleEU.h">
+      <Filter>Country\EU</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\IDN\DnLauncherDlgIDN.h">
+      <Filter>Country\IDN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\IDN\DnServiceModuleIDN.h">
+      <Filter>Country\IDN</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\RUS\DnLauncherDlgRUS.h">
+      <Filter>Country\RUS</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\RUS\DnServiceModuleRUS.h">
+      <Filter>Country\RUS</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\KRAZ\DnLauncherDlgKRAZ.h">
+      <Filter>Country\KRAZ</Filter>
+    </ClInclude>
+    <ClInclude Include="Country\KRAZ\DnServiceModuleKRAZ.h">
+      <Filter>Country\KRAZ</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\DnLauncher.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DnLauncher.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\DnLauncher.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

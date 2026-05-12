@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.ipch
+*.pch
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.log
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+output/
+ipch/
+
+# User settings
+*.user
+*.suo
