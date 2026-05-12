@@ -1,5 +1,5 @@
 //
-//	DnOptionData.h	¿É¼Ç °ü·Ã Á¤º¸ ÀúÀå Å¬·¡½º
+//	DnOptionData.h	ì˜µì…˜ ê´€ë ¨ ì •ë³´ ì €ì¥ í´ë˜ìŠ¤
 //
 
 #pragma once
@@ -13,18 +13,19 @@ struct stOptionData
 class CDnOptionData
 {
 public:
-	// Config.ini¿¡ ÀúÀå µÉ Data
+	// Config.iniì— ì €ì¥ ë  Data
 	int m_nWidth;
 	int m_nHeight;
 	int m_nGraphicQuality;
 	int m_nTextureQuality;
 	int m_bWindow;
 	int m_bVSync;
-	int m_bAutoGameStart;		// ÀÚµ¿ ½ÇÇàÀº iniÆÄÀÏ¿¡ ÀúÀåµÇÁö ¾ÊÀ½
+	int m_bAutoGameStart;		// ìë™ ì‹¤í–‰ì€ iniíŒŒì¼ì— ì €ì¥ë˜ì§€ ì•ŠìŒ
 	int m_bNewUI;
+	int m_nRenderDeviceType; // Toggle for DirectX 9 (0) vs DirectX 11 (1) in game Config.ini
 	char username[32];
 	char password[32];
-	// Partition.ini¿¡ ÀúÀå µÉ Data
+	// Partition.iniì— ì €ì¥ ë  Data
 #ifdef _USE_PARTITION_SELECT
 	int	m_nSelectChannelNum;
 	int	m_nSelectPartitionId;
@@ -34,7 +35,7 @@ public:
 	int m_nLanguageID;
 #endif // _USE_MULTILANGUAGE
 
-	std::vector<stOptionData> m_vecOptionData;	// ·±Ã³¿¡¼­ »ç¿ëÇÏ´Â ÇØ»óµµ,Ç°Áú,Ã¢¸ğµå ¿É¼ÇÁ¤º¸¸¦ Á¦¿ÜÇÏ°í vector¿¡ ¸ğ¾Æ³õ´Â´Ù.
+	std::vector<stOptionData> m_vecOptionData;	// ëŸ°ì²˜ì—ì„œ ì‚¬ìš©í•˜ëŠ” í•´ìƒë„,í’ˆì§ˆ,ì°½ëª¨ë“œ ì˜µì…˜ì •ë³´ë¥¼ ì œì™¸í•˜ê³  vectorì— ëª¨ì•„ë†“ëŠ”ë‹¤.
 
 public:
 	CDnOptionData();

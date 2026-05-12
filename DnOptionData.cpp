@@ -20,6 +20,7 @@ CDnOptionData::CDnOptionData()
 #ifdef _USE_MULTILANGUAGE
 , m_nLanguageID( 0 )
 #endif // _USE_MULTILANGUAGE
+, m_nRenderDeviceType( 0 )
 {
 }
 
@@ -63,6 +64,7 @@ BOOL CDnOptionData::SaveConfigOption( HWND hWnd )
 	fprintf( stream, "Username %s\n ", username );
 	fprintf( stream, "Password %s\n ", password );
 	fprintf( stream, "NewUI %d\n ",  m_bNewUI ? 1 : 0 );
+	fprintf( stream, "RenderDeviceType %d\n ", m_nRenderDeviceType );
 #ifdef _USE_MULTILANGUAGE
 	fprintf( stream, "LanguageID %d\n ", m_nLanguageID );
 #endif // _USE_MULTILANGUAGE
@@ -102,7 +104,7 @@ BOOL CDnOptionData::LoadConfigOption( HWND hWnd )
 	{
 		int numRead = fscanf_s( stream, "%s", szString, 256 );
 		if( numRead != 1 ) break;
-		if( !SetOptionValue( stream , szString ) )	// ÇØ»óµµ, Ç°Áú, Ã¢¸ğµå Á¦¿Ü ³ª¸ÓÁö ¿É¼ÇÀº ¾Æ·¡¿¡¼­ ÀúÀå
+		if( !SetOptionValue( stream , szString ) )	// í•´ìƒë„, í’ˆì§ˆ, ì°½ëª¨ë“œ ì œì™¸ ë‚˜ë¨¸ì§€ ì˜µì…˜ì€ ì•„ë˜ì—ì„œ ì €ì¥
 		{
 			stOptionData OptionData;
 			OptionData.m_strOptionField = szString;
@@ -214,6 +216,11 @@ BOOL CDnOptionData::SetOptionValue( FILE *stream, char * szString )
 	else if( strcmp( "TextureQuality", szString ) == 0 )
 	{
 		fscanf_s( stream, "%d", &(m_nTextureQuality) );
+		return TRUE;
+	}
+	else if( strcmp( "RenderDeviceType", szString ) == 0 )
+	{
+		fscanf_s( stream, "%d", &(m_nRenderDeviceType) );
 		return TRUE;
 	}
 	else if( strcmp( "WindowMode", szString ) == 0 )

@@ -54,7 +54,7 @@ BOOL CDnOptionDlg::OnInitDialog()
 	if( pStatc )
 		pStatc->SetWindowText( _S( STR_OPTION_CANCEL + DNPATCHINFO.GetLanguageOffset() ) );
 
-	//±‚¡∏ ∆ƒ¿œ¿« «ÿªÛµµ∏¶ æÚ¥¬¥Ÿ
+	//Í∏∞Ï°¥ ÌååÏùºÏùò Ìï¥ÏÉÅÎèÑÎ•º ÏñªÎäîÎã§
 	WCHAR wszOldRes[20]={0,};
 	for( int i=0; i<(int)pLauncherDlg->m_vecDisplayMode.size(); i++ )
 	{
@@ -122,6 +122,55 @@ BOOL CDnOptionDlg::OnInitDialog()
 			pButton->SetCheck( FALSE );
 	}
 
+	// Programmatic addition of the DirectX 11 toggle option at runtime to keep things clean and portable without complex RC file edits
+	#ifndef IDC_DX11_CHECK
+	#define IDC_DX11_CHECK 7024
+	#endif
+	#ifndef IDC_OPTION_DX11_MODE
+	#define IDC_OPTION_DX11_MODE 7025
+	#endif
+
+	HFONT hFont = (HFONT)GetFont()->GetSafeHandle();
+
+	// Convert Dialog Units (DLUs) to Pixels dynamically to support proper scaling and DPI awareness
+	CRect rectCheck( 110, 84, 120, 97 ); // DLUs (Left, Top, Right, Bottom)
+	CRect rectLabel( 124, 87, 174, 101 ); // DLUs
+	MapDialogRect( &rectCheck );
+	MapDialogRect( &rectLabel );
+
+	HWND hwndCheck = ::CreateWindowEx(
+		0,
+		_T("BUTTON"),
+		_T(""),
+		WS_CHILD | WS_VISIBLE | BS_AUTOCHECKBOX | WS_TABSTOP,
+		rectCheck.left, rectCheck.top, rectCheck.Width(), rectCheck.Height(),
+		m_hWnd,
+		(HMENU)IDC_DX11_CHECK,
+		AfxGetInstanceHandle(),
+		NULL
+	);
+	if ( hwndCheck )
+	{
+		::SendMessage( hwndCheck, WM_SETFONT, (WPARAM)hFont, TRUE );
+		::SendMessage( hwndCheck, BM_SETCHECK, DNOPTIONDATA.m_nRenderDeviceType == 1 ? BST_CHECKED : BST_UNCHECKED, 0 );
+	}
+
+	HWND hwndLabel = ::CreateWindowEx(
+		0,
+		_T("STATIC"),
+		_T("DirectX 11"),
+		WS_CHILD | WS_VISIBLE | SS_LEFT,
+		rectLabel.left, rectLabel.top, rectLabel.Width(), rectLabel.Height(),
+		m_hWnd,
+		(HMENU)IDC_OPTION_DX11_MODE,
+		AfxGetInstanceHandle(),
+		NULL
+	);
+	if ( hwndLabel )
+	{
+		::SendMessage( hwndLabel, WM_SETFONT, (WPARAM)hFont, TRUE );
+	}
+
 	return TRUE;  // return TRUE  unless you set the focus to a control
 }
 
@@ -141,6 +190,13 @@ BOOL CDnOptionDlg::OnCommand( WPARAM wParam, LPARAM lParam )
 			CButton* pButton = static_cast<CButton*>( GetDlgItem( IDC_VSYNC_CHECK ) );
 			if( pButton )
 				DNOPTIONDATA.m_bVSync = pButton->GetCheck();
+		}
+		break;
+	case IDC_DX11_CHECK:
+		{
+			CButton* pButton = static_cast<CButton*>( GetDlgItem( IDC_DX11_CHECK ) );
+			if( pButton )
+				DNOPTIONDATA.m_nRenderDeviceType = pButton->GetCheck() ? 1 : 0;
 		}
 		break;
 	case IDC_OPTION_BUTTON_OK:
